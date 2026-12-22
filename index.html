@@ -3,71 +3,268 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>1인 창작자 이필 포트폴리오</title>
-<meta name="description" content="익숙한 것을 낯설게 보고, 낯선 이야기를 다정하게 건네는 1인 창작자 이필의 포트폴리오">
-<meta property="og:title" content="1인 창작자 이필">
-<meta property="og:description" content="익숙한 것을 낯설게 보고, 낯선 이야기를 다정하게 건네요.">
-<meta property="og:image" content="assets/img/naemannaesseu-pil.jpg">
-<link rel="stylesheet" href="assets/style.css">
+<title>Feel &amp; Fill · 이채로운 × 이필</title>
+<meta name="description" content="익숙한 것을 낯설게 보고, 낯선 이야기를 다정하게 건네는 1인 창작자 이채로운 × 이필의 포트폴리오">
+<link rel="stylesheet" href="assets/book.css">
 </head>
 <body>
-<nav class="nav"><div class="wrap">
-  <a class="logo" href="#top">이필</a>
-  <ul><li><a href="#work">프로젝트</a></li><li><a href="#about">소개</a></li><li><a href="#contact">연락</a></li></ul>
-</div></nav>
-
-<header class="hero wrap" id="top">
-  <p class="mast" aria-hidden="true"><span>Feel <i class="hl">&amp;</i></span> <span>Fill</span></p>
-  <span class="eyebrow"><b>1인 창작자</b> 이필 · 소속 선넘어선</span>
-  <h1>익숙한 것을 <span class="mark">낯설게</span> 보고,<br>낯선 이야기를<br class="m-br"> <span class="mark">다정하게</span> 건네요.</h1>
-  <p class="lead">이야기가 관심에서 멈추지 않고,<br>행동과 참여로 이어질 수 있는 장을 만들고 있어요.</p>
-
-  <div class="skills">
-    <div class="skill"><span class="n">01 · 보는 법</span><h3>익숙한 것을 낯설게 보기</h3><p>누구에게나 익숙한 풍경에서,<br>내가 겪지 않는 불편까지 찾아요.</p></div>
-    <div class="skill"><span class="n">02 · 전하는 법</span><h3>낯선 이야기를 다정하게 건네기</h3><p>기능이나 통계를 늘어놓기보다,<br>받는 사람의 언어로 먼저 말을 걸어요.</p></div>
-    <div class="skill"><span class="n">03 · 움직이는 법</span><h3>행동과 참여로 잇기</h3><p>관심이 실제 행동으로 이어지는 접점을 설계하고,<br>AI와 함께 끝까지 직접 완성해요.</p></div>
-  </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="pencil" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1"/></filter></svg>
+<header class="hd">
+  <a class="logo" href="#top"><span class="mk">이채로운 <i class="x">×</i> 이필</span><small>1인 창작자</small></a>
+  <a class="hd-toc" href="#toc">목차</a>
 </header>
 
-<section class="block" id="work"><div class="wrap">
-  <div class="sec-head"><h2>프로젝트</h2><p>모든 케이스는 문제 → 판단 → 결과 → 배운 점 순서로 썼어요.</p></div>
-  <div class="cards">
-    <a class="card" href="cases/look-up.html">
-      <div class="thumb"><img src="assets/img/lookup-cover.jpg" alt="위를봐요 실제 화면"></div>
-      <div class="body"><span class="tag">1차 · 개인</span><h3>위를봐요<span class="card-sub">고개를 들면 여행이 시작돼요</span></h3><p>모두의 머리 위에 있는 하늘로, 탐조와 별 관측 여행을 큐레이션했어요. 2026 관광 데이터 활용 공모전 출품작이에요.</p><span class="more">케이스 보기 →</span></div>
-    </a>
-    <a class="card" href="cases/sanneomeosan.html">
-      <div class="thumb"><img src="assets/img/sanneomeosan-chars.jpg" alt="산넘어산 여행자와 날다람쥐 밤주먹"></div>
-      <div class="body"><span class="tag">2차 · 개인</span><h3>산넘어산<span class="card-sub">오늘, 남산 갈래?</span></h3><p>온라인 남산을 제약 없이 둘러보고, 더 넓은 서울까지 만나 보세요.</p><span class="more">케이스 보기 →</span></div>
-    </a>
-    <div class="card locked">
-      <div class="thumb">🔒 준비 중</div>
-      <div class="body"><span class="tag">최종</span><h3>최종 프로젝트</h3><p>4차에서 채워요.</p></div>
+<nav class="marks" aria-label="장 바로가기">
+  <a href="#method" data-k="method" style="--r:-1.4deg"><span>여는 말</span></a>
+  <a href="#ch1" data-k="ch1" style="--r:1deg"><span>1장</span></a>
+  <a href="#ch2" data-k="ch2" style="--r:-.8deg"><span>2장</span></a>
+  <a href="#ch3" data-k="ch3" style="--r:1.6deg"><span>3장</span></a>
+  <a href="#appendix" data-k="appendix" style="--r:-1.2deg"><span>부록</span></a>
+  <a href="#colophon" data-k="colophon" style="--r:.7deg"><span>판권</span></a>
+</nav>
+
+<!-- 첫 화면: 덮인 책 → 여는 말(소개) → 한 문장 → 목차 -->
+<section class="opener" id="top">
+  <span class="anchor" id="toc"></span>
+  <div class="pin">
+    <h1 class="sr">Feel &amp; Fill — 익숙한 것을 낯설게 보고, 낯선 이야기를 다정하게 건네는 1인 창작자 이채로운 × 이필의 책</h1>
+    <div class="scene">
+
+      <!-- PC: 펼친 두 쪽 -->
+      <div class="book book-d" data-mode="spread">
+        <div class="base" style="--o:5">
+          <div class="face page right">
+            <p class="run"><span>목차</span></p>
+            <ol class="toc">
+              <li><a href="#method"><b>여는 말</b><span class="t">이 책에 담은 것<small>보는 법 · 전하는 법 · 움직이는 법</small></span><i>→</i></a></li>
+              <li><a href="#ch1"><b>1장</b><span class="t">위를봐요<small>탐조 · 별 관측 여행 · 공모전 출품</small></span><i>→</i></a></li>
+              <li><a href="#ch2"><b>2장</b><span class="t">산넘어산<small>온라인 남산 · 기획 · 브랜드 결정</small></span><i>→</i></a></li>
+              <li class="wait"><a href="#ch3"><b>3장</b><span class="t">최종 프로젝트<small>아직 쓰고 있어요 · 4차에서 채워요</small></span><i>→</i></a></li>
+              <li><a href="#appendix"><b>부록</b><span class="t">내만내쓰 시리즈<small>생활 도구 3종 · 토스 미니앱 출시</small></span><i>→</i></a></li>
+              <li><a href="#colophon"><b>판권</b><span class="t">펴낸 사람 · 연락<small>이메일 · GitHub</small></span><i>→</i></a></li>
+            </ol>
+          </div>
+        </div>
+        <div class="leaf" data-i="1" style="--o:3">
+          <div class="face page right front">
+            <p class="run"><span>이 책의 한 문장</span></p>
+            <div class="say">
+              <p class="big">익숙한 것을<br><span class="mark">낯설게</span> 보고,<br>낯선 이야기를<br><span class="mark">다정하게</span> 건네요.</p>
+              <p class="lead">이야기가 관심에서 멈추지 않고,<br>행동과 참여로 이어질 수 있는 장을 열어요.</p>
+            </div>
+          </div>
+          <div class="face page left back" style="--o:4">
+            <p class="run"><span>Feel &amp; Fill</span></p>
+            <div class="ask">
+              <p class="q">어디부터<br>펼쳐 볼까요?</p>
+              <p class="sub">이번 호에 담은 장과 활동이에요.<br>궁금한 장을 눌러 보세요.</p>
+            </div>
+          </div>
+        </div>
+        <div class="leaf" data-i="0" style="--o:1">
+          <div class="face cover front">
+            <div class="cv cv-char">
+              <p class="c-top"><span>No. 01</span><span>1인 창작자 이채로운 <i class="x">×</i> 이필</span></p>
+              <p class="c-title" aria-hidden="true">Feel <i>&amp;</i> Fill</p>
+              <figure class="c-char" aria-hidden="true"><img src="assets/img/pil-char.png" alt="" width="530" height="436"><span class="c-bubble"><svg viewBox="0 0 220 150" aria-hidden="true"><path class="bf" d="M40 22C75 4 160 2 192 26C214 44 212 78 184 96C176 101 168 104 160 106L166 144L140 108C100 114 44 110 20 86C2 68 8 40 40 22Z"/><path class="bs" d="M40 22C75 4 160 2 192 26C214 44 212 78 184 96C176 101 168 104 160 106L166 144L140 108C100 114 44 110 20 86C2 68 8 40 40 22Z"/></svg><span class="bt">어디를<br>펼칠까요?</span></span></figure>
+              <ul class="c-lines">
+                <li><b>위를봐요</b>고개를 들면 여행이 시작돼요</li>
+                <li><b>산넘어산</b>오늘, 남산 갈래?</li>
+                <li><b>내만내쓰</b>언제까지 묵혀만 둘 거야?</li>
+              </ul>
+            </div>
+          </div>
+          <div class="face page left back" style="--o:2">
+            <p class="run"><span>Feel &amp; Fill</span></p>
+            <div class="intro">
+              <p class="eyebrow">지은이 소개</p>
+              <p class="hi">안녕하세요,<br>이채로운<span class="paren">(이필)</span>이에요.</p>
+              <p>2018년부터 2025년까지 공공 · 비영리 현장에서<br>사람들의 마음을 움직이는 콘텐츠를 만들었어요.</p>
+              <p>지나치기 쉬운 일상에서 이야기를 포착하고,<br>참여와 변화로 이어지는 접점을 고민해요.</p>
+              <p>지금은 1인 창작자로,<br>그 이야기를 직접 서비스로 만들어 보고 있어요.</p>
+              <p class="sign">1인 창작자 · 소속 선넘어선</p>
+            </div>
+          </div>
+        </div>
+        <div class="tabs" aria-hidden="true">
+          <a href="#ch1" data-k="ch1" tabindex="-1" style="--r:-1.6deg"><span><b>1장</b><em>위를봐요</em></span></a><a href="#ch2" data-k="ch2" tabindex="-1" style="--r:1.1deg"><span><b>2장</b><em>산넘어산</em></span></a><a href="#ch3" data-k="ch3" tabindex="-1" style="--r:-.6deg"><span><b>3장</b><em>쓰는 중</em></span></a><a href="#appendix" data-k="appendix" tabindex="-1" style="--r:1.8deg"><span><b>부록</b><em>내만내쓰</em></span></a>
+        </div>
+        <span class="ribbon" aria-hidden="true"><svg viewBox="0 0 24 100" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="rbG" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#9a5a00"/><stop offset=".1" stop-color="#d98a06"/><stop offset=".3" stop-color="#f7b52a"/><stop offset=".46" stop-color="#ffde7e"/><stop offset=".54" stop-color="#ffe9a6"/><stop offset=".68" stop-color="#fbc43a"/><stop offset=".88" stop-color="#d4860a"/><stop offset="1" stop-color="#8f5200"/></linearGradient>
+            <linearGradient id="rbS" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5a3500" stop-opacity=".55"/><stop offset=".2" stop-color="#5a3500" stop-opacity="0"/><stop offset=".55" stop-color="#fff" stop-opacity=".12"/><stop offset=".7" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#5a3500" stop-opacity=".12"/></linearGradient>
+            <filter id="rbW" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9 .035" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" values="0 0 0 0 .35  0 0 0 0 .2  0 0 0 0 0  0 0 0 .5 0" result="c"/><feComposite in="c" in2="SourceGraphic" operator="in"/></filter>
+            <clipPath id="rbC"><path d="M3.5 0 C3.6 30 4.6 62 6 96.5 L19.6 98 C19 62 19.4 30 20.5 0 Z"/></clipPath>
+          </defs>
+          <g clip-path="url(#rbC)">
+            <rect width="24" height="100" fill="url(#rbG)"/>
+            <rect width="24" height="100" fill="#000" filter="url(#rbW)"/>
+            <rect width="24" height="100" fill="url(#rbS)"/>
+            <path d="M5 0 C5.1 30 6 62 7.4 96.6M19.1 0 C18 30 17.7 62 18.2 97.8" fill="none" stroke="#7a4600" stroke-opacity=".55" stroke-width=".7"/>
+            <path d="M6.5 96.7 L6.9 99M9.5 97 L9.7 99.2M13 97.4 L13.1 99.4M16.4 97.7 L16.6 99.6" stroke="#b06a00" stroke-width=".5" stroke-opacity=".7"/>
+          </g>
+        </svg></span>
+      </div>
+
+      <!-- 휴대폰: 한 쪽씩 -->
+      <div class="book book-m" data-mode="single">
+        <div class="base" style="--o:4">
+          <div class="face page right">
+            <p class="run"><span>목차</span></p>
+            <p class="q">어디부터 펼쳐 볼까요?</p>
+            <ol class="toc">
+              <li><a href="#method"><b>여는 말</b><span class="t">이 책에 담은 것</span><i>→</i></a></li>
+              <li><a href="#ch1"><b>1장</b><span class="t">위를봐요</span><i>→</i></a></li>
+              <li><a href="#ch2"><b>2장</b><span class="t">산넘어산</span><i>→</i></a></li>
+              <li class="wait"><a href="#ch3"><b>3장</b><span class="t">최종 프로젝트<small>준비 중</small></span><i>→</i></a></li>
+              <li><a href="#appendix"><b>부록</b><span class="t">내만내쓰 시리즈</span><i>→</i></a></li>
+              <li><a href="#colophon"><b>판권</b><span class="t">연락</span><i>→</i></a></li>
+            </ol>
+          </div>
+        </div>
+        <div class="leaf" data-i="2" style="--o:3">
+          <div class="face page right front">
+            <p class="run"><span>이 책의 한 문장</span></p>
+            <div class="say">
+              <p class="big">익숙한 것을<br><span class="mark">낯설게</span> 보고,<br>낯선 이야기를<br><span class="mark">다정하게</span> 건네요.</p>
+              <p class="lead">이야기가 관심에서 멈추지 않고, 행동과 참여로 이어질 수 있는 장을 열어요.</p>
+            </div>
+          </div>
+        </div>
+        <div class="leaf" data-i="1" style="--o:2">
+          <div class="face page right front">
+            <p class="run"><span>Feel &amp; Fill</span></p>
+            <div class="intro">
+              <p class="eyebrow">지은이 소개</p>
+              <p class="hi">안녕하세요,<br>이채로운<span class="paren">(이필)</span>이에요.</p>
+              <p>2018년부터 2025년까지 공공 · 비영리 현장에서<br>사람들의 마음을 움직이는 콘텐츠를 만들었어요.</p>
+              <p>지나치기 쉬운 일상에서 이야기를 포착하고,<br>참여와 변화로 이어지는 접점을 고민해요.</p>
+              <p>지금은 1인 창작자로,<br>그 이야기를 직접 서비스로 만들어 보고 있어요.</p>
+              <p class="sign">1인 창작자 · 소속 선넘어선</p>
+            </div>
+          </div>
+        </div>
+        <div class="leaf" data-i="0" style="--o:1">
+          <div class="face cover front">
+            <div class="cv cv-char">
+              <p class="c-top"><span>No. 01</span><span>1인 창작자 이채로운 <i class="x">×</i> 이필</span></p>
+              <p class="c-title" aria-hidden="true">Feel <i>&amp;</i> Fill</p>
+              <figure class="c-char" aria-hidden="true"><img src="assets/img/pil-char.png" alt="" width="530" height="436"><span class="c-bubble"><svg viewBox="0 0 220 150" aria-hidden="true"><path class="bf" d="M40 22C75 4 160 2 192 26C214 44 212 78 184 96C176 101 168 104 160 106L166 144L140 108C100 114 44 110 20 86C2 68 8 40 40 22Z"/><path class="bs" d="M40 22C75 4 160 2 192 26C214 44 212 78 184 96C176 101 168 104 160 106L166 144L140 108C100 114 44 110 20 86C2 68 8 40 40 22Z"/></svg><span class="bt">어디를<br>펼칠까요?</span></span></figure>
+              <ul class="c-lines">
+                <li><b>위를봐요</b>고개를 들면 여행이 시작돼요</li>
+                <li><b>산넘어산</b>오늘, 남산 갈래?</li>
+                <li><b>내만내쓰</b>언제까지 묵혀만 둘 거야?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="tabs" aria-hidden="true">
+          <a href="#ch1" data-k="ch1" tabindex="-1" style="--r:-1.6deg"><span><b>1장</b><em>위를봐요</em></span></a><a href="#ch2" data-k="ch2" tabindex="-1" style="--r:1.1deg"><span><b>2장</b><em>산넘어산</em></span></a><a href="#ch3" data-k="ch3" tabindex="-1" style="--r:-.6deg"><span><b>3장</b><em>쓰는 중</em></span></a><a href="#appendix" data-k="appendix" tabindex="-1" style="--r:1.8deg"><span><b>부록</b><em>내만내쓰</em></span></a>
+        </div>
+      </div>
+
     </div>
+    <p class="hint" aria-hidden="true">스크롤하면 책이 펼쳐져요 ↓</p>
   </div>
+</section>
 
-  <a class="extra" href="cases/naemannaesseu.html">
-    <img src="assets/img/naemannaesseu-pil.jpg" alt="필노트 소개 이미지">
-    <div><span class="tag">그 밖의 프로젝트 · 개인</span><h3>내만내쓰 시리즈</h3><p>필노트 · 할망수첩 · R=VD 저금통. 내가 쓰려고 만든 생활 도구 3종을 하나의 이야기로 묶어 알렸어요.<br>토스 미니앱으로 3종 모두 출시했어요.</p></div>
-    <span class="more">케이스 보기 →</span>
-  </a>
-</div></section>
+<main>
+  <!-- 여는 말 -->
+  <section class="ch" id="method" data-k="method">
+    <p class="ch-run"><span>Feel &amp; Fill</span><span>여는 말</span></p>
+    <div class="ch-head">
+      <span class="ch-no">여는 말</span>
+      <h2>이 책에 담은 것</h2>
+      <p class="ch-lead">저자의 시선과 일하는 방식, 그리고 그 경험들을 모았어요. <br class="pc-br">각 장은 <b>보는 법 · 전하는 법 · 움직이는 법</b><span class="pc-only">,</span> <br class="m-br">이 세 가지를 중심으로 살펴보면 좋아요.</p>
+    </div>
+    <ol class="method">
+      <li><span class="n">01 · 보는 법</span><h3>익숙한 것을 <span class="mark">낯설게</span> 보기</h3><p>누구에게나 익숙한 풍경에서,<br>내가 겪지 않는 불편까지 찾아요.</p><p class="proof"><b>24건</b>남산탈출기 · 함께 걸으며 접수한 보수 요청 약 100건 중 실제로 고쳐진 길</p></li>
+      <li><span class="n">02 · 전하는 법</span><h3>낯선 이야기를 <span class="mark">다정하게</span> 건네기</h3><p>기능이나 통계를 늘어놓기보다,<br>받는 사람의 언어로 먼저 말을 걸어요.</p><p class="proof"><b>12,000명</b>WNC 인권 카드뉴스 · 통계 대신 구독자 사연을 첫 장에. 유료 광고 없이 3개월</p></li>
+      <li><span class="n">03 · 움직이는 법</span><h3>행동과 참여로 잇기</h3><p>관심이 실제 행동으로 이어지는 접점을 설계하고,<br>AI와 함께 끝까지 직접 완성해요.</p><p class="proof"><b>4 : 1 · 노쇼 0</b>라떼는 글이야 · 신청을 손편지로만 받았더니 정원의 네 배가 지원</p></li>
+    </ol>
+  </section>
 
-<section class="block" id="about"><div class="wrap about-one">
-  <div class="sec-head"><h2>소개</h2></div>
-  <p>2018년부터 2025년까지 공공 · 비영리 현장에서 사람들의 마음을 움직이는 콘텐츠를 만들었어요.</p>
-  <p>지나치기 쉬운 일상에서 이야기를 포착하고, 참여와 변화로 이어지는 접점을 고민해요.</p>
-  <p>지금은 1인 창작자로, 그 이야기를 직접 서비스로 만들어 보고 있어요.</p>
-</div></section>
+  <!-- 1장 -->
+  <section class="ch" id="ch1" data-k="ch1">
+    <p class="ch-run"><span>Feel &amp; Fill</span><span>1장</span></p>
+    <div class="ch-grid">
+      <div class="ch-side"><span class="ch-no">1장</span><span class="ch-kind">1차 프로젝트 · 개인</span></div>
+      <div class="ch-main">
+        <h2>위를봐요<small>고개를 들면 여행이 시작돼요</small></h2>
+        <p class="sum">모두의 머리 위에 있는 하늘로, 탐조와 별 관측 여행을 큐레이션했어요. 2026 관광 데이터 활용 공모전 출품작이에요.</p>
+        <p class="pull"><span style="--r:-1.2deg">“어디로 갈까”가 아니라</span><span style="--r:.9deg">“지금 위를 보면 뭐가 좋은가”로 자리를 잡았어요.</span></p>
+        <dl class="did"><dt>이 장에서 한 일</dt><dd>기획 · 브랜딩 · 카피 · 범위와 우선순위</dd></dl>
+        <a class="open" href="cases/look-up.html">이 장 펼치기 →</a>
+      </div>
+      <figure class="ch-fig"><span class="tape t1" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span><img src="assets/img/lookup-cover.jpg" alt="위를봐요 실제 화면" width="1500" height="1000" loading="lazy"></figure>
+    </div>
+  </section>
 
-<section class="block" id="contact"><div class="wrap">
-  <div class="sec-head"><h2>연락</h2><p>이력서 PDF는 4차에 추가해요.</p></div>
-  <div class="contact">
-    <a class="btn dark" href="mailto:call01025005624@gmail.com">✉ call01025005624@gmail.com</a>
-    <a class="btn" href="https://github.com/FeelFill" target="_blank" rel="noopener">GitHub · FeelFill</a>
-  </div>
-</div></section>
+  <!-- 2장 -->
+  <section class="ch" id="ch2" data-k="ch2">
+    <p class="ch-run"><span>Feel &amp; Fill</span><span>2장</span></p>
+    <div class="ch-grid">
+      <div class="ch-side"><span class="ch-no">2장</span><span class="ch-kind">2차 프로젝트 · 개인</span></div>
+      <div class="ch-main">
+        <h2>산넘어산<small>오늘, 남산 갈래?</small></h2>
+        <p class="sum">온라인 남산을 제약 없이 둘러보고, 더 넓은 서울까지 만나 보세요.</p>
+        <p class="pull"><span style="--r:-1.2deg">딱딱하고 어려운 이야기도</span><span style="--r:.9deg">친근하고 익숙하게 건네요.</span></p>
+        <dl class="did"><dt>이 장에서 한 일</dt><dd>기획 · 브랜드 최종 결정</dd></dl>
+        <a class="open" href="cases/sanneomeosan.html">이 장 펼치기 →</a>
+      </div>
+      <figure class="ch-fig"><span class="tape t1" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span><img src="assets/img/sanneomeosan-chars.jpg" alt="산넘어산 여행자와 날다람쥐 밤주먹" width="1500" height="1000" loading="lazy"></figure>
+    </div>
+  </section>
 
-<footer><div class="wrap">© 1인 창작자 이필 · 선넘어선 · 이 사이트도 Claude Code와 함께 만들었어요.</div></footer>
+  <!-- 3장 -->
+  <section class="ch wait" id="ch3" data-k="ch3">
+    <p class="ch-run"><span>Feel &amp; Fill</span><span>3장</span></p>
+    <div class="ch-grid">
+      <div class="ch-side"><span class="ch-no">3장</span><span class="ch-kind">최종 프로젝트</span></div>
+      <div class="ch-main">
+        <h2>아직 쓰고 있는 장<small>4차에서 채워요</small></h2>
+        <p class="sum">다음 장은 지금 쓰고 있어요.</p>
+      </div>
+      <div class="ch-fig blank" aria-hidden="true"><span class="tape t1"></span><span class="lbl">빈 쪽 · 4차에서 채워요</span></div>
+    </div>
+  </section>
+
+  <!-- 부록 -->
+  <section class="ch" id="appendix" data-k="appendix">
+    <p class="ch-run"><span>Feel &amp; Fill</span><span>부록</span></p>
+    <div class="ch-grid">
+      <div class="ch-side"><span class="ch-no">부록</span><span class="ch-kind">그 밖의 프로젝트 · 개인</span></div>
+      <div class="ch-main">
+        <h2>내만내쓰 시리즈<small>내가 만들고 내가 쓰는 생활 도구 3종</small></h2>
+        <p class="sum">필노트 · 할망수첩 · R=VD 저금통. 내가 쓰려고 만든 생활 도구 3종을 하나의 이야기로 묶어 알렸어요. 토스 미니앱으로 3종 모두 출시했어요.</p>
+        <p class="pull"><span style="--r:-1.2deg">기능 설명 대신, 찔리는 질문 한 줄.</span><span style="--r:.9deg">“언제까지 묵혀만 둘 거야?”</span></p>
+        <dl class="did"><dt>이 장에서 한 일</dt><dd>기획 · 브랜딩 · 카피 · 화면 디자인 · 기능과 화면 설계</dd></dl>
+        <a class="open" href="cases/naemannaesseu.html">부록 펼치기 →</a>
+      </div>
+      <figure class="ch-fig deck"><span class="tape t1" aria-hidden="true"></span>
+        <img src="assets/img/naemannaesseu-rvd-f1.jpg" alt="R=VD 저금통 기능 이미지" width="1600" height="900" loading="lazy">
+        <img src="assets/img/naemannaesseu-hal.jpg" alt="할망수첩 대표 이미지" width="1500" height="1000" loading="lazy">
+        <img src="assets/img/naemannaesseu-pil.jpg" alt="필노트 대표 이미지" width="1500" height="1000" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 판권 -->
+  <section class="colophon" id="colophon" data-k="colophon">
+    <div class="cp">
+      <p class="cp-title">Feel <i>&amp;</i> Fill</p>
+      <dl>
+        <div><dt>지은이</dt><dd>이채로운 <i class="x">×</i> 이필</dd></div>
+        <div><dt>펴낸 곳</dt><dd>선넘어선</dd></div>
+        <div><dt>연락</dt><dd><a href="mailto:call01025005624@gmail.com">call01025005624@gmail.com</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/FeelFill" target="_blank" rel="noopener">FeelFill</a></dd></div>
+        <div><dt>만든 도구</dt><dd>Claude Code</dd></div>
+        <div><dt>이력서</dt><dd>4차에 추가해요</dd></div>
+      </dl>
+      <p class="cp-note">이 책은 계속 쓰고 있어요.</p>
+    </div>
+  </section>
+</main>
+<script src="assets/book.js"></script>
 </body>
 </html>
