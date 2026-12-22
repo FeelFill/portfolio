@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내만내쓰 시리즈 내가 만들고 내가 쓰는 생활 도구 3종 · 1인 창작자 이필</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="../index.html">이필</a>
+  <ul><li><a href="../index.html#work">프로젝트</a></li><li><a href="../index.html#about">소개</a></li><li><a href="../index.html#contact">연락</a></li></ul>
+</div></nav>
+<main class="wrap">
+  <header class="case-hero">
+    <a class="back" href="../index.html#work">← 프로젝트 목록</a>
+    <h1>내만내쓰 시리즈<span class="h1-sub">내가 만들고 내가 쓰는 생활 도구 3종</span></h1>
+    <div class="meta"><span>그 밖의 프로젝트</span><span>개인</span><span>마케팅 케이스</span><span>필노트 · 할망수첩 · R=VD 저금통</span></div>
+  </header>
+  <div class="case-cover"><img src="../assets/img/naemannaesseu-hal.jpg" alt="할망수첩 소개 이미지"></div>
+  <nav class="toc"><a href="#s1">문제</a><a href="#s2">내 역할 · 판단</a><a href="#s3">결과</a><a href="#s4">배운 점</a><a href="#s5">링크</a></nav>
+  <article class="prose">
+<p><strong>한 줄 요약</strong><br />
+작심삼일러 이필이 자기 불편을 풀려고 만든 서비스 3개를 '내가 만들고 내가 쓴다(내만내쓰)'라는 하나의 이야기로 묶었어요.<br />
+링크 하나로 바로 써 볼 수 있게 만들고, 카카오톡과 원티드 AI Builders에서 알렸어요.</p>
+<hr />
+<h2 id="s1">1. 문제</h2>
+<table>
+<thead>
+<tr>
+<th>서비스</th>
+<th>내가 겪은 불편</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>필노트</td>
+<td>할 일 앱, 식단 앱, 다이어리를 따로 쓰다 보니 셋 다 놓쳤어요.</td>
+</tr>
+<tr>
+<td>할망수첩</td>
+<td>떠오른 영감은 메모장에 쌓이는데, 실제로 해 본 건 없었어요.</td>
+</tr>
+<tr>
+<td>R=VD 저금통</td>
+<td>바라는 일을 적어 두지 않으니 시간이 지나면 흐려졌어요.</td>
+</tr>
+</tbody>
+</table>
+<p>알리는 쪽의 숙제도 있었어요.<br />
+처음 보는 사람이 링크 하나만 보고 무엇인지, 왜 써야 하는지 알아야 했어요.<br />
+기능이 서로 다른 세 서비스를 한 사람의 이야기로 묶어야 기억에 남았어요.</p>
+<h2 id="s2">2. 내 역할 · 판단</h2>
+<p><strong>역할</strong><br />
+기획, 브랜딩, 카피, 화면 디자인(Figma), 기능과 화면 설계(MD 문서)를 직접 했어요.<br />
+구현은 그 설계대로 Claude Code와 함께 했어요.</p>
+<table>
+<thead>
+<tr>
+<th>판단</th>
+<th>이유</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>시리즈 이름을 '내만내쓰'로 정했어요.</td>
+<td>만든 사람이 제일 열심히 쓰는 것 자체가 사용 후기가 되니까요.</td>
+</tr>
+<tr>
+<td>만든 사람 이필을 서비스마다 다르게 소개했어요.</td>
+<td>작심삼일도 버거운 이필, 영감을 묵혀두기만 하던 이필, 더 나은 내일을 바라는 이필. 사용자가 자기 모습을 겹쳐 보게 하려고요.</td>
+</tr>
+<tr>
+<td>로그인과 설치 없이 링크로 바로 열리게 했어요.</td>
+<td>가입 단계에서 떠나지 않게요. 기록은 각자 폰에만 남아요.</td>
+</tr>
+<tr>
+<td>서비스마다 분위기를 다르게 잡았어요.</td>
+<td>필노트는 흑백으로 담백하게, 할망수첩은 손글씨와 B급 유머로, R=VD는 일부러 촌스러운 밈 감성으로요.</td>
+</tr>
+<tr>
+<td>R=VD 기본 사진은 햄스터로 정했어요.</td>
+<td>실존 인물 사진을 기본값으로 두지 않으려고요. 사진은 각자 바꿔 넣어요.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>뺀 것</strong><br />
+회원가입과 서버는 뺐어요.<br />
+첫 사용 장벽을 없애는 대신, 사용 데이터를 모을 수 없다는 한계를 받아들였어요.<br />
+R=VD는 소원을 하루 하나로 제한했어요.<br />
+부담 없이 매일 쌓는 습관에 집중하려고요.</p>
+<h2 id="s3">3. 결과</h2>
+<ul>
+<li>서비스 3개를 배포했어요. 휴대폰 홈 화면에 앱처럼 추가할 수 있어요.</li>
+<li>원티드 AI Builders 등록용으로 대표 이미지 3장, 기능 이미지 9장, 서비스별 소개 문구를 만들었어요.</li>
+</ul>
+<p><strong>메시지 전후</strong></p>
+<table>
+<thead>
+<tr>
+<th>대상</th>
+<th>전</th>
+<th>후</th>
+<th>바꾼 이유</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>필노트 한 줄 소개</td>
+<td>먹은 것, 한 것, 나를 챙긴 하루를 한 권에 채우는 돌봄 노트</td>
+<td><strong>다이어리 · 캘린더 · 식단일지를 하나로!</strong></td>
+<td>이미 쓰고 있는 앱 3개를 바로 떠올리게 했어요.</td>
+</tr>
+<tr>
+<td>할망수첩 제목</td>
+<td>묵혀 둔 영감을 꺼내 실천하고, 흥할지 망할지 결산하는 창작 도구</td>
+<td><strong>언제까지 묵혀만 둘 거야?</strong></td>
+<td>기능 설명보다 찔리는 질문 한 줄이 먼저 멈추게 해요.</td>
+</tr>
+<tr>
+<td>R=VD 제목</td>
+<td>아직 오지 않은 행복을 하루 하나씩 선명하게 모으는 소원 저금통</td>
+<td><strong>하루 한 소원, 미래 저금하기</strong></td>
+<td>긴 문장을 '하루 하나 · 저금'이라는 행동으로 줄였어요.</td>
+</tr>
+<tr>
+<td>카카오톡 미리보기</td>
+<td>설명 한 줄(줄바꿈이 지워져 한 덩어리로 보임)</td>
+<td>굵은 제목 + 설명 두 줄</td>
+<td>단톡방에 공유될 때 한눈에 읽히게 했어요.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>반응</strong><br />
+원티드 AI Builders 등록 반응 <span class="todo">확인 필요: 등록일 · 조회수 · 좋아요</span><br />
+사용 반응은 아직 재지 못했어요. 기록이 각자 폰에만 남는 구조라서예요.</p>
+<h3>실제 화면</h3><div class="gallery"><figure class=""><img src="../assets/img/naemannaesseu-pil.jpg" alt="필노트 대표 이미지 · 다이어리 · 캘린더 · 식단일지를 하나로!"><figcaption>필노트 대표 이미지 · 다이어리 · 캘린더 · 식단일지를 하나로!</figcaption></figure><figure class=""><img src="../assets/img/naemannaesseu-pil-f1.jpg" alt="필노트 기능 · 할 일은 시간만 적으면 정리돼요"><figcaption>필노트 기능 · 할 일은 시간만 적으면 정리돼요</figcaption></figure><figure class=""><img src="../assets/img/naemannaesseu-hal-f1.jpg" alt="할망수첩 기능 · 영감은 한 줄로 포착"><figcaption>할망수첩 기능 · 영감은 한 줄로 포착</figcaption></figure><figure class=""><img src="../assets/img/naemannaesseu-hal-f3.jpg" alt="할망수첩 기능 · 흥했나 망했나, 결산하기"><figcaption>할망수첩 기능 · 흥했나 망했나, 결산하기</figcaption></figure><figure class=""><img src="../assets/img/naemannaesseu-rvd-f1.jpg" alt="R=VD 저금통 기능 · 오늘의 소원, 딱 하나 저금"><figcaption>R=VD 저금통 기능 · 오늘의 소원, 딱 하나 저금</figcaption></figure><figure class=""><img src="../assets/img/naemannaesseu-rvd-f2.jpg" alt="R=VD 저금통 기능 · 금화가 쌓이는 유리병 저축장"><figcaption>R=VD 저금통 기능 · 금화가 쌓이는 유리병 저축장</figcaption></figure></div><h2 id="s4">4. 배운 점 <span class="todo">직접 작성: 아래는 제안</span></h2>
+<ul>
+<li>장벽을 없앤 대신 반응을 잴 장치가 없었어요. 다음에는 첫날부터 지표 하나를 정하고 시작할 거예요.</li>
+<li>기능을 설명하는 문장보다 사용자의 말이 더 강했어요.</li>
+<li>채널마다 보이는 방식이 달라요. 채널 규격부터 확인하고 만들 거예요.</li>
+</ul>
+<h2 id="s5">5. 링크</h2>
+<ul>
+<li>필노트: <a href="https://feelfill.github.io/feelfillnote/" target="_blank" rel="noopener">https://feelfill.github.io/feelfillnote/</a></li>
+<li>할망수첩: <a href="https://feelfill.github.io/halmang-note/" target="_blank" rel="noopener">https://feelfill.github.io/halmang-note/</a></li>
+<li>R=VD 저금통: <a href="https://feelfill.github.io/rvd/" target="_blank" rel="noopener">https://feelfill.github.io/rvd/</a></li>
+<li>GitHub: <a href="https://github.com/FeelFill" target="_blank" rel="noopener">https://github.com/FeelFill</a></li>
+<li>원티드 AI Builders: <span class="todo">확인 필요: 등록 주소</span></li>
+</ul>
+  </article>
+</main>
+<footer><div class="wrap">© 1인 창작자 이필 · 선넘어선</div></footer>
+</body>
+</html>
