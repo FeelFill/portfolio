@@ -10,7 +10,7 @@ SRC = ROOT / "content"
 
 CASES = [
     {
-        "md": "케이스1_위를봐요.md", "out": "look-up.html",
+        "md": "케이스1_위를봐요.md", "out": "look-up.html", "chap": "1장", "anchor": "ch1",
         "meta": ["1차 프로젝트", "개인", "2026 관광 데이터 활용 공모전 출품", "MVP 프로토타입"],
         "cover": ("lookup-cover.jpg", "위를봐요 실제 화면 · 첫 화면, 홈, 발견"),
         "gallery": [
@@ -19,7 +19,7 @@ CASES = [
         ],
     },
     {
-        "md": "케이스2_산넘어산.md", "out": "sanneomeosan.html",
+        "md": "케이스2_산넘어산.md", "out": "sanneomeosan.html", "chap": "2장", "anchor": "ch2",
         "meta": ["2차 프로젝트", "개인", "마케팅 케이스", "온라인 남산 · 서울로"],
         "cover": ("sanneomeosan-chars.jpg", "산넘어산 여행자와 날다람쥐 밤주먹"),
         "gallery": [
@@ -30,7 +30,7 @@ CASES = [
         ],
     },
     {
-        "md": "그밖의_내만내쓰시리즈.md", "out": "naemannaesseu.html",
+        "md": "그밖의_내만내쓰시리즈.md", "out": "naemannaesseu.html", "chap": "부록", "anchor": "appendix",
         "meta": ["그 밖의 프로젝트", "개인", "마케팅 케이스", "필노트 · 할망수첩 · R=VD 저금통"],
         "cover": ("naemannaesseu-hal.jpg", "할망수첩 소개 이미지"),
         "gallery": [
@@ -49,27 +49,30 @@ TEMPLATE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · 1인 창작자 이필</title>
-<link rel="stylesheet" href="../assets/style.css">
+<title>{title} · 이채로운 × 이필</title>
+<link rel="stylesheet" href="../assets/book.css">
+<link rel="stylesheet" href="../assets/case.css">
 </head>
-<body>
-<nav class="nav"><div class="wrap">
-  <a class="logo" href="../index.html">이필</a>
-  <ul><li><a href="../index.html#work">프로젝트</a></li><li><a href="../index.html#about">소개</a></li><li><a href="../index.html#contact">연락</a></li></ul>
-</div></nav>
-<main class="wrap">
-  <header class="case-hero">
-    <a class="back" href="../index.html#work">← 프로젝트 목록</a>
+<body class="case-page">
+<header class="hd">
+  <a class="logo" href="../index.html"><span class="mk">이채로운 <i class="x">×</i> 이필</span><small>1인 창작자</small></a>
+  <a class="hd-toc" href="../index.html#toc">목차</a>
+</header>
+<main class="case">
+  <article class="sheet">
+    <p class="ch-run"><span>Feel &amp; Fill</span><span>{chap}</span></p>
+    <a class="back" href="../index.html#{anchor}">← 책으로 돌아가기</a>
+    <span class="ch-no">{chap}</span>
     <h1>{h1}</h1>
     <div class="meta">{meta}</div>
-  </header>
-  {cover}
-  <nav class="toc">{toc}</nav>
-  <article class="prose">
+    {cover}
+    <nav class="toc" aria-label="이 장의 차례">{toc}</nav>
+    <div class="prose">
 {body}
+    </div>
   </article>
 </main>
-<footer><div class="wrap">© 1인 창작자 이필 · 선넘어선</div></footer>
+<footer class="case-foot">© 이채로운 × 이필 · 선넘어선 · Feel &amp; Fill</footer>
 </body>
 </html>
 """
@@ -112,16 +115,16 @@ def build(c):
         return f'<h2 id="{i}">{t}</h2>'
     html = re.sub(r"<h2>(.*?)</h2>", h2, html)
     gallery = '<div class="gallery">' + "".join(
-        f'<figure class="{w}"><img src="../assets/img/{f}" alt="{cap}"><figcaption>{cap}</figcaption></figure>'
+        f'<figure class="{w}"><span class="tape t1" aria-hidden="true"></span><img src="../assets/img/{f}" alt="{cap}"><figcaption>{cap}</figcaption></figure>'
         for f, cap, w in c["gallery"]) + "</div>"
     # '결과' 구역 끝(배운 점 앞)에 실제 화면을 넣어요
     html = re.sub(r'(<h2 id="s\d+">\d+\. 배운 점)', '<h3>실제 화면</h3>' + gallery + r"\1", html, count=1)
     cover = ""
     if c["cover"]:
         f, alt = c["cover"]
-        cover = f'<div class="case-cover"><img src="../assets/img/{f}" alt="{alt}"></div>'
+        cover = f'<figure class="case-cover"><span class="tape t1" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span><img src="../assets/img/{f}" alt="{alt}"></figure>'
     meta = "".join(f"<span>{m}</span>" for m in c["meta"])
-    out = TEMPLATE.format(title=title.replace(" // ", " "), h1=(title.replace(" // ", '<span class="h1-sub">') + "</span>") if " // " in title else title, meta=meta, cover=cover, toc="".join(toc), body=html)
+    out = TEMPLATE.format(title=title.replace(" // ", " "), h1=(title.replace(" // ", '<span class="h1-sub">') + "</span>") if " // " in title else title, meta=meta, cover=cover, toc="".join(toc), body=html, chap=c["chap"], anchor=c["anchor"])
     (ROOT / "cases" / c["out"]).write_text(out, encoding="utf-8")
     print("ok", c["out"], len(toc), "구역")
 
