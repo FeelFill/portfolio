@@ -50,6 +50,12 @@ TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · 이채로운 × 이필</title>
+<meta property="og:type" content="article">
+<meta property="og:title" content="{title} · 이채로운 × 이필">
+<meta property="og:description" content="Feel &amp; Fill · {chap}">
+<meta property="og:url" content="https://feelfill.github.io/portfolio/cases/{out}">
+<meta property="og:image" content="https://feelfill.github.io/portfolio/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/case.css">
 </head>
@@ -124,7 +130,7 @@ def build(c):
         f, alt = c["cover"]
         cover = f'<figure class="case-cover"><span class="tape t1" aria-hidden="true"></span><span class="tape t2" aria-hidden="true"></span><img src="../assets/img/{f}" alt="{alt}"></figure>'
     meta = "".join(f"<span>{m}</span>" for m in c["meta"])
-    out = TEMPLATE.format(title=title.replace(" // ", " "), h1=(title.replace(" // ", '<span class="h1-sub">') + "</span>") if " // " in title else title, meta=meta, cover=cover, toc="".join(toc), body=html, chap=c["chap"], anchor=c["anchor"])
+    out = TEMPLATE.format(title=title.replace(" // ", " "), h1=(title.replace(" // ", '<span class="h1-sub">') + "</span>") if " // " in title else title, meta=meta, cover=cover, toc="".join(toc), body=html, chap=c["chap"], anchor=c["anchor"], out=c["out"])
     (ROOT / "cases" / c["out"]).write_text(out, encoding="utf-8")
     print("ok", c["out"], len(toc), "구역")
 
