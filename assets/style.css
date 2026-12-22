@@ -22,7 +22,7 @@ body {
 a { color: inherit; }
 img { display: block; max-width: 100%; height: auto; }
 .wrap { width: min(var(--wrap), 100% - 48px); margin: 0 auto; }
-.mark { background: var(--mark); padding: 0 .1em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.mark { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M3 7 C35 3 70 5 110 4 S175 3 198 5 L196 15 C160 18 120 15 80 17 S20 16 2 17 Z' fill='%23FFF2A8'/%3E%3C/svg%3E") no-repeat 0 92% / 100% 52%; padding: 0 .06em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 
 /* 상단 메뉴 */
 .nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
